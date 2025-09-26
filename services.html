@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Our Services</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <style>
+    body {
+      font-family: "Roboto Condensed", sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+    }
+    header {
+      background: #222;
+      color: #fff;
+      padding: 1.5rem 0;
+      text-align: center;
+    }
+    .container {
+      max-width: 900px;
+      margin: 4rem auto;
+      padding: 1rem;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    }
+    h2 {
+      color: #333;
+      margin-top: 0;
+    }
+    .services-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: space-between;
+    }
+    .service {
+      flex: 1 1 250px;
+      background: #f2f2f2;
+      padding: 1.5rem;
+      border-radius: 6px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+      margin-bottom: 1rem;
+    }
+    @media (max-width: 700px) {
+      .services-list {
+        flex-direction: column;
+        gap: 1rem;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <div class="logo">Amit's Portfolio</div>
+    <!-- <div class="hamburger">
+    &#9776;
+  </div> -->
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/about.html">About</a></li>
+      <li><a href="/services.html">Services</a></li>
+      <li><a href="/contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <header>
+    <h1>Our Services</h1>
+  </header>
+  <div class="container">
+    <h2>What We Offer</h2>
+    <div class="services-list">
+      <div class="service">
+        <h3>Web Design</h3>
+        <p>Modern, responsive websites tailored to your brand and business goals.</p>
+      </div>
+      <div class="service">
+        <h3>Web Development</h3>
+        <p>Custom web applications and solutions using the latest technologies.</p>
+      </div>
+      <div class="service">
+        <h3>SEO Optimization</h3>
+        <p>Improve your website's visibility and ranking on search engines.</p>
+      </div>
+    </div>
+  </div>
+  <footer>
+    copyright &copy; 2029 Amit Maurya | All rights reserved.
+  </footer>
+</body>
+</html>
